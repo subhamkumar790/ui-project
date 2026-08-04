@@ -1,20 +1,99 @@
-<<<<<<< HEAD
-# React + Vite
+# UI Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive user interface built using **React.js** and **Tailwind CSS**. This project focuses on creating a clean, responsive, and user-friendly design with reusable components.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Modern UI Design
+- Responsive Layout
+- React Components
+- Tailwind CSS Styling
+- Fast Development with Vite
+- Clean Folder Structure
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Tailwind CSS
+- JavaScript (ES6+)
+- Vite
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# ui-project
->>>>>>> 53734e4b72cbcd13b44e3ee5f26c4d93ce1ec540
+```
+ui-project/
+│── public/
+│── src/
+│   ├── assets/
+│   ├── components/
+│   ├── context/
+│   ├── pages/
+│   ├── App.jsx
+│   └── main.jsx
+│── package.json
+│── vite.config.js
+│── README.md
+```
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/subhamkumar790/ui-project.git
+```
+
+Go to the project directory
+
+```bash
+cd ui-project
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the development server
+
+```bash
+npm run dev
+```
+
+Build for production
+
+```bash
+npm run build
+```
+
+## 📸 Preview
+
+Add your project screenshots here.
+
+Example:
+
+```
+public/preview.png
+```
+
+Then use:
+
+```md
+![Project Preview](public/preview.png)
+```
+
+## 🤝 Contributing
+
+Contributions are welcome. Feel free to fork the repository and submit a pull request.
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+## 👨‍💻 Author
+
+**Subham Kumar**
+
+- GitHub: https://github.com/subhamkumar790
+- LinkedIn: https://www.linkedin.com/in/subham-kumar-790/
